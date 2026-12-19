@@ -4,4 +4,5 @@ kinds = ["config"]
 label = "Orbit Translate"
 category = "tools"
 packages = ["python-gobject", "gtk3", "gtk-layer-shell", "wl-clipboard"]
+payload = ["orbit-translate.py", "orbit_translate", "config"]
 chmod = ["orbit-translate.py"]
